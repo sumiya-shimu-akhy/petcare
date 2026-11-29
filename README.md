@@ -3,6 +3,14 @@
 A web app where pet owners find and book trusted vets, groomers, pet sitters and trainers near them.
 Built by **Sumiya Shimu Akhy (22701070)** for **Mobile Apps Development**.
 
+## Live demo
+
+- Website: https://sumiyapetcare.pythonanywhere.com
+- Android app: download `app-debug.apk` from the [Releases page](https://github.com/sumiya-shimu-akhy/petcare/releases/latest) and install it. Allow "Install unknown apps" if the phone asks, and uninstall any older version first. The app opens the live website.
+- No account is needed to browse the demo providers. To try everything, sign up with any email address (a 6-digit code is sent to it).
+
+The website runs on a free hosting plan. If it ever shows a blank page, please contact me.
+
 ## Features
 
 | # | Required feature | What was built | Status |
