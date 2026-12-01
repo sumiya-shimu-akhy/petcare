@@ -15,7 +15,7 @@ The website runs on a free hosting plan. If it ever shows a blank page, please c
 
 | # | Required feature | What was built | Status |
 |---|---|---|---|
-| 1 | ERD | `docs/petcare_erd.pdf` (8 core tables; the helper tables PhoneOTP and SmsLog were added later) | Done |
+| 1 | ERD | `docs/petcare_erd.pdf` (10 tables) | Done |
 | 2 | Real-time commenting | Reviews and comments on provider pages, refreshed every 5 seconds without reloading | Done (polling) |
 | 3 | Like / dislike with live count | Reactions on provider pages | Done (polling) |
 | 4 | Real-time unique username check | Checks the database while typing on sign up | Done |
