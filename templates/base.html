@@ -24,6 +24,7 @@
         <a href="/providers/profile/" class="hover:underline">Provider Profile</a>
                 <a href="/phone/" class="hover:underline">Verify Phone</a>
         <a href="/bookings/requests/" class="hover:underline">Requests</a>
+                <a href="/bookings/report/" class="hover:underline">Reports</a>
         <form method="post" action="/logout/" class="ml-auto">
           {% csrf_token %}
           <button type="submit" class="bg-white text-indigo-600 px-3 py-1 rounded hover:bg-gray-100">Logout ({{ user.username }})</button>
